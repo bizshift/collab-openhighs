@@ -1,0 +1,22 @@
+# Private: links, keys and tokens
+studio_url.txt
+.colab_mcp_token
+colab_deploy_status.json
+.env
+*.log
+
+# Other people's projects, installed separately
+/colab-mcp/
+/open-higgsfield/
+
+# Old versions (they contain a token)
+/studio_src/originals_v5/
+
+# Large or generated files
+/showcase/
+/demo/*.mp4
+/downloads/
+/preview_data/
+__pycache__/
+*.pyc
+.venv/

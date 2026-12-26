@@ -1,0 +1,25 @@
+[project]
+name = "collab-openhighs"
+version = "6.0.0"
+description = "AI video, dubbing, images and chat on your own Google Colab GPU, with MCP for agents"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.13"
+dependencies = [
+    "colab-mcp",
+    "fastmcp",
+    "httpx",
+    "uvicorn",
+    "starlette",
+]
+
+[dependency-groups]
+preview = ["fastapi", "psutil", "pillow", "edge-tts", "deep-translator"]
+
+[tool.uv]
+package = false
+default-groups = []
+
+[tool.uv.sources]
+# A zip instead of a git address, so people can install without git.
+colab-mcp = { url = "https://github.com/googlecolab/colab-mcp/archive/b9ab3899e0f1fa493390b1fd6d54aa2e464ecdf1.zip" }
