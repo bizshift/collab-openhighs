@@ -19,6 +19,8 @@ Make AI films with sound, dub them into other languages and chat with a coding m
 
 ## Install
 
+New here? Follow the short [install and use guide](GUIDE.md).
+
 ### The easy way: only a browser
 
 1. [**Open the notebook in Colab**](https://colab.research.google.com/github/bizshift/collab-openhighs/blob/main/LTX25_Vercel_Studio.ipynb).
